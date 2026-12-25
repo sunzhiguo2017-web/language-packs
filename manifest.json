@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20",
+  "version": "2026-12-25",
   "packs": {
     "english": {
       "file": "english.json",
@@ -12,6 +12,12 @@
       "version": "2026-12-20",
       "sha256": "350ab1f70243be7821ca57dca49addcbdb198519a3f09badf40c782adda3e1c2",
       "count": 1632
+    },
+    "japanese_starter": {
+      "file": "japanese_starter.json",
+      "version": "2026-12-25",
+      "sha256": "1252229ce0819fcc87c4d26e59a43abd10abf2cafb26ec082004a693536cf660",
+      "count": 60
     }
   }
 }
